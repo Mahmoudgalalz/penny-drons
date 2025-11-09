@@ -56,4 +56,5 @@ export const ordersRelations = relations(orders, ({ one }) => ({
 }));
 
 export type Order = typeof orders.$inferSelect;
+export type OrderStatus = Order['status'];
 export type NewOrder = typeof orders.$inferInsert;
