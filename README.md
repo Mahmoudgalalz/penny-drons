@@ -2,6 +2,10 @@
 
 A comprehensive NestJS-based backend for managing drone delivery operations with automated simulation, real-time tracking, and intelligent job assignment.
 
+## Demo Simulation
+
+![Demo Simulation](./image.png)
+
 ## 🌟 Features
 
 - **JWT Authentication** with role-based access control (Admin, End User, Drone)

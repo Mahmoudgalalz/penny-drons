@@ -34,6 +34,8 @@ export class SimulationService implements OnModuleInit {
       this.logger.warn('Simulation already running');
       return;
     }
+    this.logger.log('Seeding drones...');
+    void this.seedDrones();
 
     this.logger.log('Starting drone simulation...');
     this.simulationInterval = setInterval(() => {
